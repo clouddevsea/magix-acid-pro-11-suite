@@ -71,3 +71,4 @@ Snapshots are written to the project's backup folder while playback or recording
 Magix Acid Pro 11 Suite is a product of MAGIX Software GmbH. MAGIX, ACID and Acid Pro are trademarks of MAGIX Software GmbH. VST is a trademark of Steinberg Media Technologies GmbH. Windows is a trademark of Microsoft Corporation. All other trademarks belong to their respective owners.
 
 <!-- m:8008160d34 -->
+
